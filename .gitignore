@@ -3,8 +3,6 @@ dist/
 .DS_Store
 *.log
 *.tsbuildinfo
-.env
-.env.local
 
 # Legacy Turbo cache
 .turbo/
@@ -27,3 +25,4 @@ fixtures/*/.wrangler/
 .opencode/plans
 
 fixtures/*/.cloudflare/
+config.bat
